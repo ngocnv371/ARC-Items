@@ -14,7 +14,7 @@ already there. A base's seed is fixed by its id, so a redraw gives the same pict
 
     python tools/gen_icons.py [base ...] [--all] [--no-render]
 
-Set COMFY_ICON to another comfy-icon.mjs, GODOT to another Godot 4.7 .NET editor.
+Set COMFY_ICON to another comfy-icon.mjs, GODOT to another Godot 4.8 .NET editor.
 """
 import argparse
 import json
@@ -33,8 +33,8 @@ ICONS = ROOT / "icons"
 SIZE = 256
 
 GEN = Path(os.environ.get("COMFY_ICON", "D:/dev/comfy-helper/comfy-icon.mjs"))
-GODOT = os.environ.get("GODOT", "D:/installed/godot-4.7.2/Godot_v4.7.2-stable_mono_win64/"
-                       "Godot_v4.7.2-stable_mono_win64_console.exe")
+GODOT = os.environ.get("GODOT", "D:/installed/godot-4.8/Godot_v4.8-stable_mono_win64/"
+                       "Godot_v4.8-stable_mono_win64_console.exe")
 
 FRAME = ("A painting of one object: {}.\n\n"
          "A single object, shown whole at a slight three-quarter angle, centred and filling most of the "
